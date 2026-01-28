@@ -1,3 +1,11 @@
+<<<<<<< HEAD
 this is first line of conflict file
 this is the second line of conflict file
 this is the third line of conflict`
+
+This is the first line 
+
+This is third line
+
+this is forth line
+
