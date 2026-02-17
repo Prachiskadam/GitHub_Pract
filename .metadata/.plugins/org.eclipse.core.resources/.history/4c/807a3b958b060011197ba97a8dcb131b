@@ -1,0 +1,19 @@
+package Lec2;
+import static io.restassured.RestAssured.given;
+
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+
+import org.testng.annotations.Test;
+public class POstUsingHashmap {
+
+	@Test
+	public void postData() {
+		HashMap<String,Object>map = new HashMap<>();
+		map.put("UserId", 12);
+		map.put("title", "This is yhe title");
+		map.put("body", "This is the body");
+		
+	}
+}

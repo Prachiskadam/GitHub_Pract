@@ -1,0 +1,64 @@
+package com.Epam.Rest_Basics;
+
+import static io.restassured.RestAssured.given;
+
+import java.util.HashMap;
+
+import org.testng.annotations.Test;
+
+public class PostExample {
+
+	@Test
+	void PostData() {
+		
+		HashMap<String,Object>data = new HashMap<>();
+				data.put("id",201);
+				data.put("title", "kadam");
+				data.put("body", "wsedrftgyhujik");
+				
+		
+		given()
+		.contentType("application/json")
+		.body(data)
+		
+		.when()
+		.post("https://jsonplaceholder.typicode.com/posts")
+		
+		
+		.then()
+		 .statusCode(201);
+//		 .log().all();
+		 
+		 
+		
+	}
+	
+int id;
+	@Test
+	void AbstractData() {
+		
+//		HashMap<String,Object>data = new HashMap<>();
+//				data.put("id",201);
+//				data.put("title", "kadam");
+//				data.put("body", "wsedrftgyhujik");
+//				
+		
+		 id = given()
+		.contentType("application/json")
+		.body(data)
+		
+		.when()
+		.post("https://jsonplaceholder.typicode.com/posts")
+		
+		
+		.then()
+		 .extract()
+		 .jsonPath()
+		 .getInt("id");
+		 
+		System.out.println(id) ;
+		
+	}
+	
+	
+}

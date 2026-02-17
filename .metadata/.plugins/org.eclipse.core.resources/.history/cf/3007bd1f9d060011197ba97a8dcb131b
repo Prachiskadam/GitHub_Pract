@@ -1,0 +1,14 @@
+package Lec3;
+
+public class Cookies {
+
+	@Test
+	public void verifyCookies() {}
+	
+	given()
+	.when()
+	.get("https://www.google.com/?zx=1770740524109&no_sw_cr=1")
+	.then()
+	.cookie("AEC","AaJma5usRedRZleVhREBKKuqYqIJ9lggQA7MSxCFDP5R_dGUDthzOKKrJg")
+	.log().all();
+}

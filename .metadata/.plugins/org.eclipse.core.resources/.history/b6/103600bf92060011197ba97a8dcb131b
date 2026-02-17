@@ -1,0 +1,36 @@
+package Lec2;
+
+import static io.restassured.RestAssured.given;
+import static org.hamcrest.Matchers.equalTo;
+
+import java.io.File;
+
+import org.testng.annotations.Test;
+
+public class Data_From_File {
+	@Test
+	public void postDataUsingJson() {
+	
+		File f = new File(".//Data_From_file.java");
+		
+	
+		
+		
+		given()
+		.contentType("application/json")
+		.body()
+		
+		.when()
+		 .post("https://jsonplaceholder.typicode.com/posts")
+		
+		.then()
+		.statusCode(201)
+		.body("userId",equalTo(12))
+		.body("title",equalTo("This is the title"))
+		.body("body", equalTo("This is the  body content"))
+		.log().all();
+		
+		
+	}
+	
+}

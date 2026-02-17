@@ -1,0 +1,17 @@
+package ParsePractice_Chatgpt;
+
+import org.json.JSONObject;
+import org.testng.annotations.Test;
+
+public class Parse_Json {
+
+	@Test
+	public void parseJson() {
+		.given()
+		.
+		.when()
+		.get()
+		JSONObject ob = new JSONObject();
+		System.out.println(ob.getInt("id");
+	}
+}

@@ -1,0 +1,38 @@
+package Lec2;
+
+public class Data_For_POJO {
+	
+	int  userId;
+	String title;
+	String body;
+	
+	void setUserId(int userId)
+	{
+		this.userId = userId;
+	}
+	int getUserId()
+	{
+		
+		return userId;
+	}
+	
+	void setTitle(String title)
+	{
+		this.title=title;
+	}
+	String getTitle()
+	{
+		
+		return title;
+	}
+	
+	void setBody(String body)
+	{
+		this.body = body;
+	}
+	int getBody()
+	{
+		
+		return body;
+	}
+}

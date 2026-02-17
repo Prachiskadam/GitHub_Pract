@@ -1,0 +1,11 @@
+package ParsePractice_Chatgpt;
+
+import org.testng.annotations.Test;
+
+public class Parse_Json {
+
+	@Test
+	public void parseJson() {
+		
+	}
+}
